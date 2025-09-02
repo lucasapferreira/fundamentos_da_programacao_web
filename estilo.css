@@ -1,0 +1,141 @@
+/* Geral */
+body {
+    font-family: 'Roboto', sans-serif; /* Fonte*/
+    margin: 0; /* margens */
+    padding: 0; /*preenchimento*/
+    font-size: 18px; /* Tamanho da fonte */
+}
+
+
+header {
+    position: fixed; /* Fixar menu */
+    top: 0; /* Alinha ao topo */
+    left: 0; /* Alinha à esquerda */
+    right: 0; /* Alinha à direita */
+    background-color: #333; /* Cor de fundo */
+    color: white; /* Cor do texto */
+    padding: 15px 0; /* Espaçamento vertical */
+    z-index: 1000; /*  menu acima de tudo */
+}
+
+/* Estilos do Menu */
+nav ul {
+    list-style-type: none; /* Remove marcadores */
+    padding: 0; /* Remove preenchimento*/
+    display: flex; /* Alinh os itens */
+    justify-content: center; /* Centralizar */
+}
+
+nav ul li {
+    margin: 0 30px; /* Espaçamento entre os itens*/
+}
+
+nav ul li a {
+    color: white; /* Cor do texto dos links */
+    text-decoration: none; /* Remove sublinhado */
+    transition: color 0.3s; /* passar o mouse */
+    font-size: 20px; /* Tamanho da fonte */
+    font-style: oblique; /*itálico */
+    font-family: cursive; /* Roboto */
+}
+
+nav ul li a:hover {
+    color: #ffcc00; /* Muda a cor ao passar o mouse */
+}
+
+/*Seções */
+section {
+    padding: 80px 20px; /* Espaçamento interno aumentado */
+    min-height: 100vh; /* Altura */
+    display: flex; /* centralizar o conteúdo */
+    flex-direction: column; /* Alinha o conteúdo na coluna */
+    align-items: center; /* Centraliza  */
+    justify-content: flex-start; /* Alinha o conteúdo ao topo */
+    border: 2px solid #ccc; /* Borda */
+    border-radius: 15px; /* Bordas arredondadas */
+    background: rgba(255, 255, 255, 0.8); /* Fundo branco */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra*/
+    margin: 20px; /* Margem entre as seções */
+    font-style: oblique; /* Define o texto dos parágrafos em itálico */
+    font-family: cursive; /* fonte itálica Roboto */
+}
+
+/* Títulos das Seções */
+section h1 {
+    margin-top: 200px; /* Espaçamento de 200px acima do título */
+    text-align: center; /* Centraliza o título */
+    margin-bottom: 100px; /*200px de espaço abaixo do título */
+    font-size: 36px; /* Tamanho da fonte */
+    font-style: oblique; /* Define o texto dos parágrafos em itálico */
+    font-family: cursive; /* fonte itálica  Roboto */
+}
+
+/* Estilo para seções pares */
+section:nth-of-type(even) {
+    background-color: #f4f4f4; /* Cor de fundo alternada*/
+}
+
+/* Estilos dos Ícones de Redes Sociais */
+.social-links {
+    margin-top: 30px; /* Espaçamento acima dos ícones  */
+    display: flex; /* Usado para centralizar os ícones */
+    justify-content: center; /* Centraliza os ícones horizontalmente */
+}
+
+.social-icon {
+    margin-right: 20px; /* Espaçamento entre os ícones*/
+}
+
+.social-icon img {
+    width: 60px; /* Tamanho dos ícones  */
+    height: 60px; /* Tamanho dos ícones  */
+    transition: transform 0.3s; /*passar o mouse */
+}
+
+.social-icon:hover img {
+    transform: scale(1.1); /* Aumenta o tamanho do ícone ao passar o mouse */
+}
+
+/* Estilo para a Seção de Contato */
+.contato-section {
+    padding: 60px 20px; /* Espaçamento interno */
+    min-height: 60vh; /* Altura mínima da seção de contato */
+    display: flex; /* Usado para centralizar*/
+    flex-direction: column; /* Alinha o conteúdo  */
+    align-items: center; /* Centraliza horizontalmente */
+    justify-content: center; /* Centraliza verticalmente */
+    border: 2px solid #ccc; /* Borda sólida */
+    border-radius: 15px; /* Bordas arredondadas */
+    background: rgba(255, 255, 255, 0.8); /* Fundo branco */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra */
+    margin: 20px; /* Margem entre as seções */
+}
+
+/* Estilos das Informações de Contato */
+.contact-info {
+    margin-top: 30px; /* Espaçamento acima das informações de contato aumentado */
+    text-align: center; /* Centraliza o texto */
+}
+
+.contact-info p {
+    margin: 10px 0; /* Margem entre os parágrafos */
+    text-align: center; /* Centraliza o texto dos parágrafos */
+    font-size: 18px; /* Tamanho da fonte dos parágrafos aumentado */
+    font-style: oblique; /* Define o texto dos parágrafos em itálico */
+    font-family: cursive; /* Garante que a fonte itálica seja Roboto */
+}
+
+#foto {
+
+    margin-top: 100px;
+    position: absolute; /* mover a imagem livremente */
+    width: 100px; /* Ajuste o tamanho da imagem */
+    height: auto; /* Mantém a proporção da imagem */
+}
+
+.image-container {
+    position: relative; /* Permite que a imagem se mova*/
+    overflow: hidden; /* Esconde a parte da imagem que sai  */
+    width: 100%; /* Largura*/
+    height: 200px; /* Altura do contêiner*/
+}
